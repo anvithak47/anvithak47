@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Anvitha 👋
 
-<!--
-**anvithak47/anvithak47** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy building practical software projects that solve real-world problems.
 
-Here are some ideas to get you started:
+## Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 [Gram Mitra](https://github.com/anvithak47/Gram-Mitra)
+A business-support platform designed to help users explore business opportunities, understand local competition, and access business and loan guidance. Includes Kannada and English support.
+
+### 🏛️ [AICTE Portal](https://github.com/anvithak47/aicte-portal)
+An AICTE approval workflow demonstration platform with application tracking, document management, compliance monitoring, and role-based dashboards.
+
+### 🎧 [SunoGo](https://github.com/arshiyanish18/SunoGo)
+A collaborative project: Smart Navigation Headphone for Assistive Obstacle Detection. I contributed to this project with the team.
+
+## Connect
+
+- GitHub: [@anvithak47](https://github.com/anvithak47)
+
+---
